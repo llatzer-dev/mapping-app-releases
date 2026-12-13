@@ -1,11 +1,11 @@
-# Mapa Vivo — instaladores
+# Mapping App — instaladores
 
-Aquí solo se publican los instaladores de **Mapa Vivo**, un editor de mapas rítmicos (formato `.osu`) para Windows.
+Aquí solo se publican los instaladores de **Mapping App**, un editor de mapas rítmicos (formato `.osu`) para Windows.
 El código de la app no está en este repositorio.
 
 ## Descargar
 
-Baja el último `MapaVivo-Setup-x.y.z.exe` desde [Releases](https://github.com/llatzer-dev/mapping-app/releases/latest) e instálalo.
+Baja el último `MapaVivo-Setup-x.y.z.exe` desde [Releases](https://github.com/llatzer-dev/mapping-app-releases/releases/latest) e instálalo.
 
 La app busca actualizaciones cada vez que se abre, y también desde **Ajustes → Buscar actualizaciones**.
 
