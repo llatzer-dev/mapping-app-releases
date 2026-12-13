@@ -5,7 +5,7 @@ El código de la app no está en este repositorio.
 
 ## Descargar
 
-Baja el último `MapaVivo-Setup-x.y.z.exe` desde [Releases](https://github.com/llatzer-dev/mapa-vivo-releases/releases/latest) e instálalo.
+Baja el último `MapaVivo-Setup-x.y.z.exe` desde [Releases](https://github.com/llatzer-dev/mapping-app/releases/latest) e instálalo.
 
 La app busca actualizaciones cada vez que se abre, y también desde **Ajustes → Buscar actualizaciones**.
 
